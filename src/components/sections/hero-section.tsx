@@ -5,7 +5,7 @@ import MagneticText from "../animations/magnetic-text";
 
 export default function HeroSection() {
   return (
-    <section className=" w-full bg-old-news">
+    <section className=" w-full bg-gray-200">
       <div className="container min-h-[calc(100vh-80px)] text-gray-900 flex flex-col">
         <div className=" grow grid place-items-center ">
           <div className="space-y-5 text-center">
