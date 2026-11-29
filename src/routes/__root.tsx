@@ -9,6 +9,7 @@ import Header from "#/components/layouts/header";
 import CustomCursor from "#/components/animations/custom-cursor";
 import { SmoothScroll } from "#/components/animations/smooth-scroll";
 import Footer from "#/components/layouts/footer";
+import Loading from "#/pages/loading";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -33,6 +34,9 @@ export const Route = createRootRoute({
   }),
   shellComponent: RootDocument,
   notFoundComponent: NotFound,
+  pendingComponent: Loading,
+  pendingMinMs: 0,
+  pendingMs: 20,
 });
 
 function RootDocument({ children }: { children: React.ReactNode }) {

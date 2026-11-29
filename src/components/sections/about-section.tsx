@@ -1,20 +1,43 @@
 import MagneticText from "../animations/magnetic-text";
+import { Button } from "@base-ui/react";
 
 export default function AboutSection() {
   return (
-    <section className="min-h-screen py-10 text-gray-50 bg-gray-800">
-      <div className="container">
-        <div className=" flex justify-between">
-          <h2 className=" uppercase text-xl sm:text-2xl md:text-3xl font-bold text-old-news">
-            About @ Me
-          </h2>
+    <section className="relative  text-gray-50 bg-black/90">
+      <div className="  container py-10 lg:py-14 min-h-screen border border-white/10 space-y-3">
+        <div className=" flex justify-between pb-5">
+          <h2 className=" uppercase text-xl sm:text-2xl md:text-3xl font-black">About @ Me</h2>
           <div className=" flex items-center gap-3">
-            <div className=" w-10 h-0.5 bg-gray-50 rounded"></div>
+            <div className=" w-10 border-b border-white/30 rounded"></div>
             <h3 className=" uppercase">
               <span className=" md:hidden">Since 2021</span>
               <MagneticText cursorText="Still 2026">Since 2021</MagneticText>
             </h3>
           </div>
+        </div>
+        <div className=" left-0 w-full absolute border-b border-white/10"></div>
+        <div className=" py-5">
+          <div className=" space-y-7 mb-7">
+            <h3 className=" text-2xl lg:text-4xl font-extralight leading-tight">
+              I am a Frontend Developer obsessed with transforming complex requirements into smooth,
+              intuitive, and high-performance digital products.
+            </h3>
+            <p className=" text-lg md:text-2xl font-extralight text-white/50">
+              Over the past 4+ years, I have architected and shipped enterprise-grade interfaces,
+              dynamic dashboards, and bespoke platforms. I bridge the gap between Figma design
+              intuition and production-ready engineering, using modern React/Next.js architectures
+              and agentic AI development pipelines to deliver quality at speed.
+            </p>
+
+            <Button
+              className={
+                " uppercase px-7 py-3 text-base text-white/60 hover:text-white/90  border border-white/10 active:translate-0.5 transition-all duration-500"
+              }
+            >
+              Download CV
+            </Button>
+          </div>
+          <div className=" left-0 w-full absolute border-b border-white/10"></div>
         </div>
       </div>
     </section>

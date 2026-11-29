@@ -5,21 +5,23 @@ import MagneticText from "../animations/magnetic-text";
 
 export default function HeroSection() {
   return (
-    <section className=" w-full bg-gray-200">
-      <div className="container min-h-[calc(100vh-80px)] text-gray-900 flex flex-col">
+    <section className=" w-full bg-gray-50 relative">
+      <div className="container min-h-[calc(100vh-80px)] text-black/90 flex flex-col border-x border-black/10">
         <div className=" grow grid place-items-center ">
           <div className="space-y-5 text-center">
             <p> 👋 Hi, I'm Htet Myat Aung</p>
-            <h2 className=" uppercase text-5xl md:text-4xl lg:text-5xl  xl:text-7xl font-bold">
+            <div className=" left-0 w-full absolute border-b border-black/10"></div>
+            <h2 className=" uppercase text-5xl md:text-4xl lg:text-5xl  xl:text-7xl font-black pt-5">
               <span>Frontend</span>{" "}
-              <MagneticText className=" text-orange-700 text-start" cursorText="Engineer">
+              <MagneticText className=" text-orange-500 text-start" cursorText="Engineer">
                 Developer
               </MagneticText>
             </h2>
-            <h2 className=" text-orange-700 md:hidden uppercase text-5xl md:text-4xl lg:text-5xl xl:text-7xl text-center font-bold">
+            <h2 className=" text-orange-500 md:hidden uppercase text-5xl md:text-4xl lg:text-5xl xl:text-7xl text-center font-black">
               Developer
             </h2>
-            <div className=" mt-5">
+            <div className=" left-0 w-full absolute border-b border-black/10"></div>
+            <div className=" pt-5">
               {/* <Button
                 className={
                   " px-5 py-2 rounded-full border flex w-fit items-center gap-3 cursor-pointer mx-auto"
@@ -27,7 +29,7 @@ export default function HeroSection() {
                 render={<Link href={"/"} />}
               >
                 {" "}
-                <span className=" size-8 rounded-full bg-gray-800 grid place-items-center">
+                <span className=" size-8 rounded-full bg-black/90 grid place-items-center">
                   <HugeiconsIcon
                     icon={ArrowRight01Icon}
                     size={18}
@@ -35,16 +37,23 @@ export default function HeroSection() {
                   />
                 </span>
               </Button> */}
-              <Button size={"lg"} variant={"outline"} className={" rounded-full py-6"}>
+
+              <Button
+                size={"lg"}
+                variant={"outline"}
+                className={" rounded-full py-6 shadow-xs backdrop-blur-md bg-white hover:bg-white"}
+              >
                 <span className=" mx-2 text-base">Contact Me</span>
-                <span className={"size-8 rounded-full bg-gray-800 grid place-items-center"}>
+                <span className={"size-8 rounded-full bg-black/90 grid place-items-center"}>
                   <HugeiconsIcon icon={ArrowRight01Icon} size={18} className=" text-gray-50" />
                 </span>
               </Button>
             </div>
           </div>
         </div>
-        <div className=" space-y-2 text-center pb-5">
+        <div className=" space-y-2 text-center pb-5 border-x border-black/10">
+          <div className=" left-0 w-full absolute border-b border-black/10"></div>
+          <div className=" h-3"></div>
           <h4 className=" lg:text-lg font-medium">Based in Yangon, Myanmar.</h4>
           <p className=" text-gray-700">
             I design and build clear, fast interfaces for complex web products.

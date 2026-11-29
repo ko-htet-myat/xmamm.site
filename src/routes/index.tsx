@@ -5,7 +5,9 @@ import SkillSection from "#/components/sections/skill-section";
 import WorkSection from "#/components/sections/work-section";
 import { createFileRoute } from "@tanstack/react-router";
 
-export const Route = createFileRoute("/")({ component: Home });
+export const Route = createFileRoute("/")({
+  component: Home,
+});
 
 function Home() {
   return (
