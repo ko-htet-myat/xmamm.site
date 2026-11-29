@@ -1,14 +1,18 @@
+import AboutSection from "#/components/sections/about-section";
+import HeroSection from "#/components/sections/hero-section";
+import ServiceSection from "#/components/sections/service-section";
+import WorkSection from "#/components/sections/work-section";
 import { createFileRoute } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/")({ component: Home });
 
 function Home() {
   return (
-    <div className="p-8">
-      <h1 className="text-4xl font-bold">Welcome to TanStack Start</h1>
-      <p className="mt-4 text-lg">
-        Edit <code>src/routes/index.tsx</code> to get started.
-      </p>
-    </div>
+    <main>
+      <HeroSection />
+      <AboutSection />
+      <WorkSection />
+      <ServiceSection />
+    </main>
   );
 }

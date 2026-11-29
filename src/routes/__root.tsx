@@ -3,6 +3,12 @@ import { TanStackRouterDevtoolsPanel } from "@tanstack/react-router-devtools";
 import { TanStackDevtools } from "@tanstack/react-devtools";
 
 import appCss from "../styles.css?url";
+import "lenis/dist/lenis.css";
+import NotFound from "#/pages/not-found";
+import Header from "#/components/layouts/header";
+import CustomCursor from "#/components/animations/custom-cursor";
+import { SmoothScroll } from "#/components/animations/smooth-scroll";
+import Footer from "#/components/layouts/footer";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -15,7 +21,7 @@ export const Route = createRootRoute({
         content: "width=device-width, initial-scale=1",
       },
       {
-        title: "TanStack Start Starter",
+        title: "Htet Myat Aung | Frontend Engineer",
       },
     ],
     links: [
@@ -26,6 +32,7 @@ export const Route = createRootRoute({
     ],
   }),
   shellComponent: RootDocument,
+  notFoundComponent: NotFound,
 });
 
 function RootDocument({ children }: { children: React.ReactNode }) {
@@ -35,7 +42,12 @@ function RootDocument({ children }: { children: React.ReactNode }) {
         <HeadContent />
       </head>
       <body>
-        {children}
+        <CustomCursor />
+        <SmoothScroll>
+          <Header />
+          {children}
+          <Footer />
+        </SmoothScroll>
         <TanStackDevtools
           config={{
             position: "bottom-right",
