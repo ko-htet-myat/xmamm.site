@@ -13,11 +13,11 @@ export default function HeroSection() {
             <div className=" left-0 w-full absolute border-b border-black/10"></div>
             <h2 className=" uppercase text-5xl md:text-4xl lg:text-5xl  xl:text-7xl font-black pt-5">
               <span>Frontend</span>{" "}
-              <MagneticText className=" text-orange-500 text-start" cursorText="Engineer">
+              <MagneticText className=" text-orange-400 text-start" cursorText="Engineer">
                 Developer
               </MagneticText>
             </h2>
-            <h2 className=" text-orange-500 md:hidden uppercase text-5xl md:text-4xl lg:text-5xl xl:text-7xl text-center font-black">
+            <h2 className=" text-orange-400 md:hidden uppercase text-5xl md:text-4xl lg:text-5xl xl:text-7xl text-center font-black">
               Developer
             </h2>
             <div className=" left-0 w-full absolute border-b border-black/10"></div>

@@ -23,7 +23,7 @@ function MarqueeRow({ items, direction = "left", speed = 8 }: RowProps) {
 
   return (
     <div
-      className="flex overflow-hidden whitespace-nowrap select-none py-3"
+      className="flex overflow-hidden whitespace-nowrap select-none py-7"
       onMouseEnter={() => setIsRowHovered(true)}
       onMouseLeave={() => setIsRowHovered(false)}
     >
@@ -68,15 +68,17 @@ export default function SkillSection() {
   ];
 
   return (
-    <div className="w-full overflow-hidden py-10 text-black/80 dark:text-white border-b border-black/15">
-      <div className="container mb-10">
-        <h3 className="uppercase text-xl sm:text-2xl md:text-3xl font-bold text-orange-500">
+    <div className="w-full overflow-hidden text-black/80 dark:text-white">
+      <div className="container py-10 border-x border-black/10">
+        <h3 className="uppercase text-xl sm:text-2xl md:text-3xl font-bold text-orange-400">
           Here are some of the technologies I work with.
         </h3>
       </div>
+      <div className=" left-0 w-full absolute border-b border-black/10"></div>
       {rows.map((row, index) => (
         <MarqueeRow key={index} items={row.items} direction={row.direction} speed={row.speed} />
       ))}
+      <div className=" left-0 w-full absolute border-b border-black/10"></div>
     </div>
   );
 }
