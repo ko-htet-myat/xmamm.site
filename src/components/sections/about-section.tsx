@@ -4,7 +4,7 @@ import { Button } from "@base-ui/react";
 export default function AboutSection() {
   return (
     <section className="relative  text-gray-50 bg-black/90">
-      <div className="  container py-10 lg:py-14 min-h-screen border border-white/10 space-y-3">
+      <div className="  container py-10 lg:py-14 border border-white/10 space-y-3">
         <div className=" flex justify-between pb-5">
           <h2 className=" uppercase text-xl sm:text-2xl md:text-3xl font-black">About @ Me</h2>
           <div className=" flex items-center gap-3">
@@ -22,20 +22,24 @@ export default function AboutSection() {
               I am a Frontend Developer obsessed with transforming complex requirements into smooth,
               intuitive, and high-performance digital products.
             </h3>
-            <p className=" text-lg md:text-2xl font-extralight text-white/50">
+            <p className=" text-lg md:text-2xl font-extralight text-white/60">
               Over the past 4+ years, I have architected and shipped enterprise-grade interfaces,
               dynamic dashboards, and bespoke platforms. I bridge the gap between Figma design
               intuition and production-ready engineering, using modern React/Next.js architectures
               and agentic AI development pipelines to deliver quality at speed.
             </p>
 
-            <Button
-              className={
-                " uppercase px-7 py-3 text-base text-white/60 hover:text-white/90  border border-white/10 active:translate-0.5 transition-all duration-500"
-              }
-            >
-              Download CV
-            </Button>
+            <div>
+              <div className=" left-0 w-full absolute border-b border-white/10"></div>
+              <Button
+                className={
+                  " uppercase px-7 py-3 text-base text-white/60 hover:text-white/90  border-x border-white/10 active:translate-0.5 transition-all duration-500"
+                }
+              >
+                Download CV
+              </Button>
+              <div className=" left-0 w-full absolute border-b border-white/10"></div>
+            </div>
           </div>
           <div className=" left-0 w-full absolute border-b border-white/10"></div>
         </div>

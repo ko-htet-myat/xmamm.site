@@ -14,8 +14,8 @@ function Home() {
     <main>
       <HeroSection />
       <AboutSection />
-      <SkillSection />
       <WorkSection />
+      <SkillSection />
       <ServiceSection />
     </main>
   );
