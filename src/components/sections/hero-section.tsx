@@ -37,17 +37,18 @@ export default function HeroSection() {
                   />
                 </span>
               </Button> */}
-
+              <div className=" left-0 w-full absolute border-b border-black/10"></div>
               <Button
                 size={"lg"}
                 variant={"outline"}
-                className={" rounded-full py-6 shadow-xs backdrop-blur-md bg-white hover:bg-white"}
+                className={" py-6 border-b-0 backdrop-blur-md bg-white hover:bg-white"}
               >
                 <span className=" mx-2 text-base">Contact Me</span>
-                <span className={"size-8 rounded-full bg-black/90 grid place-items-center"}>
+                <span className={"size-8 bg-black/80 grid place-items-center"}>
                   <HugeiconsIcon icon={ArrowRight01Icon} size={18} className=" text-gray-50" />
                 </span>
               </Button>
+              <div className=" left-0 w-full absolute border-b border-black/10"></div>
             </div>
           </div>
         </div>
