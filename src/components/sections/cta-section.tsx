@@ -5,7 +5,7 @@ import { motion } from "motion/react";
 export default function CTASection() {
   return (
     <section className="relative text-white/90 bg-black/90">
-      <div className="container py-10 lg:py-14 border border-white/10">
+      <div className="container py-10 lg:py-14 border-x border-white/10">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
