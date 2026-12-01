@@ -41,14 +41,14 @@ const items = [
 
 export default function ServiceSection() {
   return (
-    <section className="min-h-screen py-10 text-gray-50 bg-black/90 relative">
+    <section className="min-h-screen py-10 text-white/90 bg-black/90 relative">
       <div className=" left-0 w-full absolute border-b border-white/10"></div>
       <div className="container border-x border-b border-white/10">
         <div className=" py-7 space-y-3">
-          <h2 className=" uppercase text-xl sm:text-2xl md:text-3xl font-bold text-old-news">
+          <h2 className=" uppercase text-xl sm:text-2xl md:text-3xl font-extrabold">
             SERVICES I AM PROVIDING
           </h2>
-          <p className=" text-base font-light text-white/50 leading-tight">
+          <p className=" text-base font-light text-white/60 leading-tight">
             Providing end-to-end web development and interface design. Committed to delivering
             pixel-perfect, high-performance applications tailored to your business goals.
           </p>
@@ -64,7 +64,7 @@ export default function ServiceSection() {
               >
                 <AccordionTrigger className={" text-base"}>{item.trigger}</AccordionTrigger>
                 <AccordionContent
-                  className={" text-lg font-light text-white/60 leading-tight pb-5"}
+                  className={" text-base lg:text-lg font-light text-white/60 leading-tight pb-5"}
                 >
                   {item.content}
                 </AccordionContent>
@@ -76,7 +76,7 @@ export default function ServiceSection() {
             <img src={Img} alt="services" className=" grayscale mb-5" />
             <div className=" w-full border-b border-white/10"></div>
             <div className=" py-5">
-              <p className=" text-6xl font-black text-center text-white/50">O1</p>
+              <p className=" text-6xl font-extrabold text-center text-white/50">O1</p>
             </div>
           </div>
         </div>

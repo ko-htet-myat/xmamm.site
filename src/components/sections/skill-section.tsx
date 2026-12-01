@@ -31,7 +31,7 @@ function MarqueeRow({ items, direction = "left", speed = 8 }: RowProps) {
         {repeatedItems.map((text, idx) => (
           <div
             key={idx}
-            className="group relative inline-block cursor-pointer text-5xl md:text-6xl lg:text-7xl font-black uppercase tracking-tight"
+            className="group relative inline-block cursor-pointer text-5xl md:text-6xl lg:text-7xl font-extrabold uppercase tracking-tight"
           >
             <span className="lg:hidden text-black/60">{text}</span>
             {/* Base Outlined Text */}
@@ -70,7 +70,7 @@ export default function SkillSection() {
   return (
     <div className="w-full overflow-hidden text-black/70 dark:text-white">
       <div className="container py-10 border-x border-black/10">
-        <h3 className="uppercase text-xl sm:text-2xl md:text-3xl font-bold text-black/90">
+        <h3 className="uppercase text-xl sm:text-2xl md:text-3xl font-extrabold text-black/90">
           Here are some of the technologies I work with.
         </h3>
       </div>

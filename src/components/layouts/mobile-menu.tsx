@@ -19,7 +19,7 @@ export default function MobileMenu() {
         <SheetTrigger
           render={
             <Button variant="ghost">
-              <HugeiconsIcon icon={Menu11Icon} className=" text-black/90" />
+              <HugeiconsIcon icon={Menu11Icon} size={20} className=" text-black/90" />
             </Button>
           }
         />

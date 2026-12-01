@@ -9,7 +9,9 @@ export default function WorkSection() {
       <div className=" left-0 w-full absolute border-b border-black/10"></div>
       <div className="container py-10 border-x border-black/10">
         <div className=" flex justify-between pb-10">
-          <h2 className=" uppercase text-xl sm:text-2xl md:text-3xl font-black">Selected Works</h2>
+          <h2 className=" uppercase text-xl sm:text-2xl md:text-3xl font-extrabold">
+            Selected Works
+          </h2>
         </div>
         <div className=" left-0 w-full absolute border-b border-black/10"></div>
         <div className=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 lg:gap-7">
