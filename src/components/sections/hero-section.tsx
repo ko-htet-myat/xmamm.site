@@ -12,7 +12,7 @@ export default function HeroSection() {
             <p> 👋 Hi, I'm Htet Myat Aung</p>
             <div className=" left-0 w-full absolute border-b border-black/10"></div>
             <h2 className=" uppercase text-5xl md:text-4xl lg:text-5xl  xl:text-7xl font-extrabold pt-5">
-              <span>Frontend</span>{" "}
+              <span data-cursor-hover>Frontend</span>{" "}
               <MagneticText className=" text-black/60 text-start" cursorText="Engineer">
                 Developer
               </MagneticText>

@@ -45,7 +45,10 @@ export default function ServiceSection() {
       <div className=" left-0 w-full absolute border-b border-white/10"></div>
       <div className="container border-x border-b border-white/10">
         <div className=" py-7 space-y-3">
-          <h2 className=" uppercase text-xl sm:text-2xl md:text-3xl font-extrabold">
+          <h2
+            data-cursor-hover
+            className=" w-fit uppercase text-xl sm:text-2xl md:text-3xl font-extrabold"
+          >
             SERVICES I AM PROVIDING
           </h2>
           <p className=" text-base font-light text-white/60 leading-tight">

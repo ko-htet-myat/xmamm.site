@@ -8,8 +8,11 @@ export default function WorkSection() {
     <section className=" relative  text-black/90 bg-gray-50">
       <div className=" left-0 w-full absolute border-b border-black/10"></div>
       <div className="container py-10 border-x border-black/10">
-        <div className=" flex justify-between pb-10">
-          <h2 className=" uppercase text-xl sm:text-2xl md:text-3xl font-extrabold">
+        <div className=" pb-10">
+          <h2
+            data-cursor-hover
+            className=" w-fit uppercase text-xl sm:text-2xl md:text-3xl font-extrabold"
+          >
             Selected Works
           </h2>
         </div>
@@ -17,7 +20,10 @@ export default function WorkSection() {
         <div className=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 lg:gap-7">
           {WORK_DATA.map((data, _id) => (
             <div key={_id} className=" py-7 border-x border-b lg:border-b-0 border-black/10">
-              <Card className="relative mx-auto w-full max-w-sm pt-0 shadow-none right-0 border-0">
+              <Card
+                data-cursor-hover
+                className="relative mx-auto w-full max-w-sm pt-0 shadow-none right-0 border-0"
+              >
                 <div className="group relative aspect-video w-full overflow-hidden">
                   <img
                     src={Img}

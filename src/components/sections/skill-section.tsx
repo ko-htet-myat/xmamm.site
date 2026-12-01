@@ -30,6 +30,7 @@ function MarqueeRow({ items, direction = "left", speed = 8 }: RowProps) {
       <motion.div className="flex shrink-0 gap-10 pr-10" style={{ x }}>
         {repeatedItems.map((text, idx) => (
           <div
+            data-cursor-hover
             key={idx}
             className="group relative inline-block cursor-pointer text-5xl md:text-6xl lg:text-7xl font-extrabold uppercase tracking-tight"
           >
@@ -70,7 +71,10 @@ export default function SkillSection() {
   return (
     <div className="w-full overflow-hidden text-black/70 dark:text-white">
       <div className="container py-10 border-x border-black/10">
-        <h3 className="uppercase text-xl sm:text-2xl md:text-3xl font-extrabold text-black/90">
+        <h3
+          data-cursor-hover
+          className=" w-fit uppercase text-xl sm:text-2xl md:text-3xl font-extrabold text-black/90"
+        >
           Here are some of the technologies I work with.
         </h3>
       </div>

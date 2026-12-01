@@ -6,7 +6,12 @@ export default function AboutSection() {
     <section className="relative  text-gray-50 bg-black/90">
       <div className="  container py-10 lg:py-14 border border-white/10 space-y-3">
         <div className=" flex justify-between pb-5">
-          <h2 className=" uppercase text-xl sm:text-2xl md:text-3xl font-extrabold">About @ Me</h2>
+          <h2
+            data-cursor-hover
+            className=" w-fit uppercase text-xl sm:text-2xl md:text-3xl font-extrabold"
+          >
+            About @ Me
+          </h2>
           <div className=" flex items-center gap-3">
             <div className=" w-10 border-b border-white/30 rounded"></div>
             <h3 className=" uppercase">

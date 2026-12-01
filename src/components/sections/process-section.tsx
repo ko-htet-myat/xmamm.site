@@ -50,8 +50,9 @@ export default function ProcessSection() {
               My approach / SDLC
             </p>
             <h2
+              data-cursor-hover
               id="process-heading"
-              className="text-xl font-extrabold uppercase sm:text-2xl md:text-3xl"
+              className=" w-fit text-xl font-extrabold uppercase sm:text-2xl md:text-3xl"
             >
               From idea to impact.
             </h2>
@@ -73,7 +74,12 @@ export default function ProcessSection() {
               <span className="text-sm font-medium tabular-nums text-black/40">
                 {step.number} / 06
               </span>
-              <h3 className="text-xl font-semibold tracking-tight text-black/70">{step.title}</h3>
+              <h3
+                data-cursor-hover
+                className=" w-fit text-xl font-semibold tracking-tight text-black/70"
+              >
+                {step.title}
+              </h3>
               <p className=" text-sm leading-relaxed text-black/60 md:text-base">
                 {step.description}
               </p>
