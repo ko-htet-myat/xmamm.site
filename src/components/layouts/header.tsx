@@ -23,9 +23,9 @@ const menus = [
 
 export default function Header() {
   return (
-    <nav className=" bg-old-news text-gray-500 border-b py-4 border-black/10">
+    <nav className="sticky top-0 z-[60] h-[var(--mobile-nav-height)] border-b border-black/10 bg-gray-50 text-gray-500 lg:static lg:z-auto lg:h-auto lg:py-4">
       <div className=" hidden lg:block left-0 w-full absolute border-b border-black/10"></div>
-      <div className=" container flex items-center justify-between border-x border-black/10">
+      <div className=" container flex h-full items-center justify-between border-x border-black/10 lg:h-auto">
         <h3 className=" text-black/90 font-bold text-lg lg:text-xl">
           <Link to={"/"}>P.</Link>
         </h3>

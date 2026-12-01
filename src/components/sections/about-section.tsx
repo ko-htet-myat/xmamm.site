@@ -3,7 +3,7 @@ import { Button } from "@base-ui/react";
 
 export default function AboutSection() {
   return (
-    <section className="relative  text-gray-50 bg-black/90">
+    <section id="about" className="relative  text-gray-50 bg-black/90">
       <div className="  container py-10 lg:py-14 border border-white/10 space-y-3">
         <div className=" flex justify-between pb-5">
           <h2

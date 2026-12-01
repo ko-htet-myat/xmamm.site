@@ -41,7 +41,11 @@ const steps = [
 
 export default function ProcessSection() {
   return (
-    <section aria-labelledby="process-heading" className="bg-white/10 text-black/90 relative">
+    <section
+      id="process"
+      aria-labelledby="process-heading"
+      className="bg-white/10 text-black/90 relative"
+    >
       <div className="container py-10 border-x border-black/10 px-0">
         <div className=" left-0 w-full absolute border-b border-black/10"></div>
         <div className=" px-4 py-10 sm:px-6 lg:gap-12">
