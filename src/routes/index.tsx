@@ -1,5 +1,6 @@
 import AboutSection from "#/components/sections/about-section";
 import CTASection from "#/components/sections/cta-section";
+import WorkExperience from "#/components/sections/experience-section";
 import HeroSection from "#/components/sections/hero-section";
 import ProcessSection from "#/components/sections/process-section";
 import ServiceSection from "#/components/sections/service-section";
@@ -16,6 +17,7 @@ function Home() {
     <main>
       <HeroSection />
       <AboutSection />
+      <WorkExperience />
       <WorkSection />
       <SkillSection />
       <ServiceSection />

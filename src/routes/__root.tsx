@@ -10,6 +10,7 @@ import CustomCursor from "#/components/animations/custom-cursor";
 import { SmoothScroll } from "#/components/animations/smooth-scroll";
 import Footer from "#/components/layouts/footer";
 import Loading from "#/pages/loading";
+import { ScrollToTop } from "#/components/animations/scroll-to-top";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -26,6 +27,7 @@ export const Route = createRootRoute({
       },
     ],
     links: [
+      { rel: "icon", href: "/favicon.ico" },
       {
         rel: "stylesheet",
         href: appCss,
@@ -51,6 +53,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
           <Header />
           {children}
           <Footer />
+          <ScrollToTop />
         </SmoothScroll>
         <TanStackDevtools
           config={{

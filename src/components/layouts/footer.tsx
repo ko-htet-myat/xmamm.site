@@ -59,7 +59,10 @@ export default function Footer() {
       <div className=" container py-16 border-x border-white/10">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10 lg:gap-8 mb-12 md:mb-14">
           <div className="col-span-2">
-            <h3 className="text-3xl md:text-4xl font-bold text-zinc-50 tracking-tighter mb-6 uppercase">
+            <h3
+              data-cursor-hover
+              className=" w-fit text-3xl md:text-4xl font-bold text-zinc-50 tracking-tighter mb-6 uppercase"
+            >
               Let&apos;s build something <br />
               <span className="text-white/70">extraordinary</span>
             </h3>
@@ -127,7 +130,7 @@ export default function Footer() {
           <p>&copy; {currentYear} Htet Myat Aung. All rights reserved.</p>
           <div className="flex items-center gap-1 mt-4 md:mt-0">
             <span>Made with</span>
-            <span className="text-zinc-50 font-medium">❤️</span>
+            <span className="text-zinc-50 font-medium">by me</span>
           </div>
         </div>
       </div>
