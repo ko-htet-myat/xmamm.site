@@ -66,7 +66,7 @@ export default function CustomCursor() {
 
   return (
     // Hidden on touch/mobile screens via `hidden lg:block`
-    <div className="pointer-events-none fixed inset-0 z-50 hidden lg:block">
+    <div className="pointer-events-none fixed inset-0 z-[70] hidden lg:block">
       {/* Inner Snappy Dot */}
       <div
         ref={dotRef}

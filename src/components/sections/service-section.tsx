@@ -41,7 +41,7 @@ const items = [
 
 export default function ServiceSection() {
   return (
-    <section className="min-h-screen py-10 text-white/90 bg-black/90 relative">
+    <section id="services" className="min-h-screen py-10 text-white/90 bg-black/90 relative">
       <div className=" left-0 w-full absolute border-b border-white/10"></div>
       <div className="container border-x border-b border-white/10">
         <div className=" py-7 space-y-3">

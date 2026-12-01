@@ -52,6 +52,7 @@
 
 :root {
   --mobile-nav-height: 69px;
+  --desktop-nav-height: 75px;
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
@@ -86,10 +87,15 @@
   --sidebar-ring: oklch(0.708 0 0);
 }
 
-@media (max-width: 1023px) {
+section[id],
+footer[id] {
+  scroll-margin-top: calc(var(--mobile-nav-height) + 1rem);
+}
+
+@media (min-width: 1024px) {
   section[id],
   footer[id] {
-    scroll-margin-top: calc(var(--mobile-nav-height) + 1rem);
+    scroll-margin-top: calc(var(--desktop-nav-height) + 1rem);
   }
 }
 
