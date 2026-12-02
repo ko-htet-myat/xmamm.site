@@ -1,4 +1,5 @@
 import { WORK_DATA } from "#/data/works";
+import SplitText from "#/components/SplitText";
 
 import { Card, CardHeader, CardTitle } from "@/components/ui/card";
 
@@ -8,12 +9,24 @@ export default function WorkSection() {
       <div className=" left-0 w-full absolute border-b border-black/10"></div>
       <div className="container py-10 border-x border-black/10">
         <div className=" pb-10">
-          <h2
+          <SplitText
             data-cursor-hover
-            className=" w-fit uppercase text-xl sm:text-2xl md:text-3xl font-extrabold"
-          >
-            Selected Works
-          </h2>
+            text="Selected Works"
+            className="w-fit uppercase text-xl sm:text-2xl md:text-3xl font-extrabold"
+            effect="rise"
+            splitType="chars"
+            delay={50}
+            duration={1.25}
+            staggerFrom="start"
+            trigger="view"
+            hoverEffect="lift"
+            loop={false}
+            loopDelay={1.5}
+            mask={false}
+            threshold={0.1}
+            rootMargin="-100px"
+            textAlign="initial"
+          />
         </div>
         <div className=" left-0 w-full absolute border-b border-black/10"></div>
         <div className=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 lg:gap-7">

@@ -2,17 +2,23 @@ import { HugeiconsIcon } from "@hugeicons/react";
 import { ArrowRight01Icon } from "@hugeicons/core-free-icons";
 import { Button } from "../ui/button";
 import MagneticText from "../animations/magnetic-text";
+import { SparklesText } from "../ui/sparkles-text";
+import Crosshair from "#/components/Crosshair";
+import { useRef } from "react";
 
 export default function HeroSection() {
+  const containerRef = useRef<HTMLElement | null>(null);
   return (
-    <section id="home" className=" w-full bg-gray-50 relative">
-      <div className="container min-h-[calc(100vh-80px)] text-black/90 flex flex-col border-x border-black/10">
+    <section ref={containerRef} id="home" className=" w-full bg-gray-50 relative">
+      <div className=" z-10 container min-h-[calc(100vh-80px)] text-black/90 flex flex-col border-x border-black/10">
         <div className=" grow grid place-items-center ">
           <div className="space-y-5 text-center">
-            <p> 👋 Hi, I'm Htet Myat Aung</p>
+            <p className=" target w-fit mx-auto"> 👋 Hi, I'm Htet Myat Aung</p>
             <div className=" left-0 w-full absolute border-b border-black/10"></div>
             <h2 className=" uppercase text-5xl md:text-4xl lg:text-5xl  xl:text-7xl font-extrabold pt-5">
-              <span data-cursor-hover>Frontend</span>{" "}
+              <SparklesText className="target" data-cursor-hover>
+                Frontend
+              </SparklesText>{" "}
               <MagneticText className=" text-black/60 text-start" cursorText="Engineer">
                 Developer
               </MagneticText>
@@ -41,7 +47,7 @@ export default function HeroSection() {
               <Button
                 size={"lg"}
                 variant={"outline"}
-                className={" py-6 border-b-0 backdrop-blur-md bg-white hover:bg-white"}
+                className={" target py-6 border-b-0 backdrop-blur-md bg-white hover:bg-white"}
               >
                 <span className=" mx-2 text-base">Contact Me</span>
                 <span className={"size-8 bg-black/80 grid place-items-center"}>
@@ -55,12 +61,37 @@ export default function HeroSection() {
         <div className=" space-y-2 text-center pb-5 border-x border-black/10">
           <div className=" left-0 w-full absolute border-b border-black/10"></div>
           <div className=" h-3"></div>
-          <h4 className=" lg:text-lg font-medium">Based in Yangon, Myanmar.</h4>
-          <p className=" text-gray-700">
+          <h4 className=" target w-fit mx-auto lg:text-lg font-medium">
+            Based in Yangon, Myanmar.
+          </h4>
+          <p className="w-fit mx-auto target text-gray-700">
             I design and build clear, fast interfaces for complex web products.
           </p>
         </div>
       </div>
+      {/* <Particles
+        className="absolute inset-0 z-0"
+        quantity={100}
+        ease={80}
+        color="#000000"
+        refresh
+      /> */}
+      <Crosshair
+        containerRef={containerRef}
+        color="#0000001A"
+        targetEffect="lock"
+        targetSelector=".target"
+        thickness={1}
+        opacity={0.85}
+        smoothing={0.35}
+        showCoordinates
+        lineStyle="solid"
+        blendMode="normal"
+        gap={0}
+        fade={0}
+        clickPulse
+        hideCursor={false}
+      />
     </section>
   );
 }

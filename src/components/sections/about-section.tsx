@@ -1,17 +1,30 @@
 import MagneticText from "../animations/magnetic-text";
 import { Button } from "@base-ui/react";
+import SplitText from "#/components/SplitText";
+import ElectricBorder from "#/components/ElectricBorder";
 
 export default function AboutSection() {
   return (
     <section id="about" className="relative  text-gray-50 bg-black/90">
-      <div className="  container py-10 lg:py-14 border border-white/10 space-y-3">
+      <div className="container py-10 lg:py-14 border border-white/10 space-y-3">
         <div className=" flex justify-between pb-5">
-          <h2
+          <SplitText
             data-cursor-hover
+            text=" About @ Me"
             className=" w-fit uppercase text-xl sm:text-2xl md:text-3xl font-extrabold"
-          >
-            About @ Me
-          </h2>
+            effect="rise"
+            splitType="chars"
+            delay={50}
+            duration={1.25}
+            staggerFrom="start"
+            trigger="view"
+            hoverEffect="lift"
+            loop={false}
+            loopDelay={1.5}
+            mask={false}
+            threshold={0.1}
+            rootMargin="-100px"
+          />
           <div className=" flex items-center gap-3">
             <div className=" w-10 border-b border-white/30 rounded"></div>
             <h3 className=" uppercase">
@@ -22,11 +35,27 @@ export default function AboutSection() {
         </div>
         <div className=" left-0 w-full absolute border-b border-white/10"></div>
         <div className=" py-5">
-          <div className=" space-y-7 mb-7">
-            <h3 className=" text-2xl lg:text-4xl font-extralight leading-tight">
-              I am a Frontend Developer obsessed with transforming complex requirements into smooth,
-              intuitive, and high-performance digital products.
-            </h3>
+          <div className="space-y-7 mb-7">
+            <SplitText
+              data-cursor-hover
+              text="I am a Frontend Developer obsessed with transforming complex
+              requirements into smooth, intuitive, and high-performance digital
+              products."
+              className="text-2xl lg:text-4xl font-extralight leading-tight"
+              effect="rise"
+              splitType="chars"
+              delay={50}
+              duration={1.25}
+              staggerFrom="start"
+              trigger="view"
+              hoverEffect="lift"
+              loop={false}
+              loopDelay={1.5}
+              mask={false}
+              threshold={0.1}
+              rootMargin="-100px"
+              textAlign="initial"
+            />
             <p className=" text-lg md:text-2xl font-extralight text-white/60">
               Over the past 4+ years, I have architected and shipped enterprise-grade interfaces,
               dynamic dashboards, and bespoke platforms. I bridge the gap between Figma design
@@ -36,13 +65,26 @@ export default function AboutSection() {
 
             <div>
               <div className=" left-0 w-full absolute border-b border-white/10"></div>
-              <Button
-                className={
-                  " uppercase px-7 py-3 text-base text-white/60 hover:text-white/90  border-x border-white/10 active:translate-0.5 transition-all duration-500"
-                }
+              <ElectricBorder
+                color="#ffffff99"
+                speed={1}
+                chaos={0.5}
+                spread={0.6}
+                strands={2}
+                thickness={0.5}
+                borderRadius={0}
+                className="w-fit"
+                glow={0}
               >
-                Download CV
-              </Button>
+                <Button
+                  className={
+                    " uppercase px-7 py-3 text-base text-white/60 hover:text-white/90  border-x border-white/10 active:translate-0.5 transition-all duration-500"
+                  }
+                >
+                  Download CV
+                </Button>
+              </ElectricBorder>
+
               <div className=" left-0 w-full absolute border-b border-white/10"></div>
             </div>
           </div>

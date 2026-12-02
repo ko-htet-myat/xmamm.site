@@ -1,3 +1,5 @@
+import SplitText from "#/components/SplitText";
+
 const steps = [
   {
     number: "01",
@@ -50,16 +52,30 @@ export default function ProcessSection() {
         <div className=" left-0 w-full absolute border-b border-black/10"></div>
         <div className=" px-4 py-10 sm:px-6 lg:gap-12">
           <div className="space-y-4">
-            <p className=" text-xs font-semibold uppercase tracking-[0.2em] text-black/50">
+            <p
+              id="process-heading"
+              className=" text-xs font-semibold uppercase tracking-[0.2em] text-black/50"
+            >
               My approach / SDLC
             </p>
-            <h2
+            <SplitText
               data-cursor-hover
-              id="process-heading"
-              className=" w-fit text-xl font-extrabold uppercase sm:text-2xl md:text-3xl"
-            >
-              From idea to impact.
-            </h2>
+              text=" From idea to impact."
+              className="w-fit uppercase text-xl sm:text-2xl md:text-3xl font-extrabold"
+              effect="rise"
+              splitType="chars"
+              delay={50}
+              duration={1.25}
+              staggerFrom="start"
+              trigger="view"
+              hoverEffect="lift"
+              loop={false}
+              loopDelay={1.5}
+              mask={false}
+              threshold={0.1}
+              rootMargin="-100px"
+              textAlign="initial"
+            />
           </div>
           <p className=" text-base font-light leading-relaxed text-black/60 md:text-lg">
             A simple, repeatable process that keeps every decision focused on the people using the

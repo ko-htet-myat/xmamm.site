@@ -5,6 +5,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import Img from "#/assets/service.jpg";
+import SplitText from "#/components/SplitText";
 
 const items = [
   {
@@ -45,12 +46,24 @@ export default function ServiceSection() {
       <div className=" left-0 w-full absolute border-b border-white/10"></div>
       <div className="container border-x border-b border-white/10">
         <div className=" py-7 space-y-3">
-          <h2
+          <SplitText
             data-cursor-hover
-            className=" w-fit uppercase text-xl sm:text-2xl md:text-3xl font-extrabold"
-          >
-            SERVICES I AM PROVIDING
-          </h2>
+            text="SERVICES I AM PROVIDING"
+            className="w-fit uppercase text-xl sm:text-2xl md:text-3xl font-extrabold"
+            effect="rise"
+            splitType="chars"
+            delay={50}
+            duration={1.25}
+            staggerFrom="start"
+            trigger="view"
+            hoverEffect="lift"
+            loop={false}
+            loopDelay={1.5}
+            mask={false}
+            threshold={0.1}
+            rootMargin="-100px"
+            textAlign="initial"
+          />
           <p className=" text-base font-light text-white/60 leading-tight">
             Providing end-to-end web development and interface design. Committed to delivering
             pixel-perfect, high-performance applications tailored to your business goals.

@@ -1,6 +1,7 @@
 import { NavigationMenu } from "@base-ui/react/navigation-menu";
 import { useSectionNavigation } from "@/lib/use-section-navigation";
 import MobileMenu from "./mobile-menu";
+import { ScrollProgress } from "../ui/scroll-progress";
 
 const menus = [
   { title: "Home", link: "/#home" },
@@ -40,6 +41,7 @@ export default function Header() {
         <MobileMenu />
       </div>
       <div className=" left-0 w-full absolute border-b border-black/10"></div>
+      <ScrollProgress className="top-0 z-50" />
     </nav>
   );
 }
