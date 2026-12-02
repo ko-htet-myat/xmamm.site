@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { motion, useAnimationFrame, useMotionValue, useTransform, wrap } from "motion/react";
 import { GatewayOverhead } from "../ui/gateway-svg-illustration";
 import { HugeiconsIcon } from "@hugeicons/react";
@@ -10,11 +10,30 @@ interface RowProps {
   speed?: number;
 }
 
-function MarqueeRow({ items, direction = "left", speed = 8 }: RowProps) {
+function MarqueeRow({ items, direction = "left", speed = 40 }: RowProps) {
   const [isRowHovered, setIsRowHovered] = useState(false);
+  const [sequenceWidth, setSequenceWidth] = useState(0);
+  const sequenceRef = useRef<HTMLDivElement>(null);
   const baseX = useMotionValue(0);
 
-  const x = useTransform(baseX, (v) => `${wrap(-50, 0, v)}%`);
+  const x = useTransform(baseX, (v) =>
+    sequenceWidth === 0 ? "0px" : `${wrap(-sequenceWidth, 0, v)}px`,
+  );
+
+  useEffect(() => {
+    const sequence = sequenceRef.current;
+    if (!sequence) return;
+
+    const measureWidth = () => {
+      setSequenceWidth(sequence.getBoundingClientRect().width);
+    };
+
+    measureWidth();
+    const observer = new ResizeObserver(measureWidth);
+    observer.observe(sequence);
+
+    return () => observer.disconnect();
+  }, [items]);
 
   useAnimationFrame((_, delta) => {
     if (isRowHovered) return;
@@ -22,39 +41,45 @@ function MarqueeRow({ items, direction = "left", speed = 8 }: RowProps) {
     baseX.set(baseX.get() + moveBy);
   });
 
-  const repeatedItems = [...items, ...items, ...items, ...items];
-
   return (
     <div
       className="flex overflow-hidden whitespace-nowrap select-none py-7"
       onMouseEnter={() => setIsRowHovered(true)}
       onMouseLeave={() => setIsRowHovered(false)}
     >
-      <motion.div className="flex shrink-0 gap-10 pr-10" style={{ x }}>
-        {repeatedItems.map((text, idx) => (
+      <motion.div className="flex w-max" style={{ x }}>
+        {Array.from({ length: 4 }, (_, copyIndex) => (
           <div
-            data-cursor-hover
-            key={idx}
-            className="group relative inline-block cursor-pointer text-5xl md:text-6xl lg:text-7xl font-extrabold uppercase tracking-tight"
+            className="flex shrink-0 gap-10 pr-10"
+            key={copyIndex}
+            ref={copyIndex === 0 ? sequenceRef : undefined}
           >
-            <span className="lg:hidden text-black/60">{text}</span>
-            {/* Base Outlined Text */}
-            <span
-              className=" hidden lg:inline transition-opacity duration-300 text-black/30 opacity-50"
-              style={{
-                WebkitTextStroke: "1px currentColor",
-              }}
-            >
-              {text}
-            </span>
+            {items.map((text, idx) => (
+              <div
+                data-cursor-hover
+                key={`${copyIndex}-${idx}`}
+                className="group relative inline-block cursor-pointer text-5xl md:text-6xl lg:text-7xl font-extrabold uppercase tracking-tight"
+              >
+                <span className="lg:hidden text-black/60">{text}</span>
+                {/* Base Outlined Text */}
+                <span
+                  className=" hidden lg:inline transition-opacity duration-300 text-black/30 opacity-50"
+                  style={{
+                    WebkitTextStroke: "1px currentColor",
+                  }}
+                >
+                  {text}
+                </span>
 
-            {/* Hover Filled Overlay (wipes from left to right) */}
-            <span
-              aria-hidden="true"
-              className="absolute inset-0 overflow-hidden w-0 group-hover:w-full transition-all duration-500 ease-out text-current"
-            >
-              {text}
-            </span>
+                {/* Hover Filled Overlay (wipes from left to right) */}
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-0 overflow-hidden w-0 group-hover:w-full transition-all duration-500 ease-out text-current"
+                >
+                  {text}
+                </span>
+              </div>
+            ))}
           </div>
         ))}
       </motion.div>
@@ -82,7 +107,7 @@ export default function SkillSection() {
         "Figma",
       ],
       direction: "left" as const,
-      speed: 3,
+      speed: 90,
     },
   ];
 

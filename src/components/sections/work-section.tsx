@@ -1,7 +1,6 @@
 import { WORK_DATA } from "#/data/works";
 
 import { Card, CardHeader, CardTitle } from "@/components/ui/card";
-import Img from "#/assets/project.jpg";
 
 export default function WorkSection() {
   return (
@@ -26,7 +25,7 @@ export default function WorkSection() {
               >
                 <div className="group relative aspect-video w-full overflow-hidden">
                   <img
-                    src={Img}
+                    src={data.img}
                     alt="Event cover"
                     className="h-full w-full object-cover grayscale transition-transform duration-500 group-hover:scale-110 dark:brightness-40"
                   />
@@ -36,7 +35,7 @@ export default function WorkSection() {
                   {/* <CardAction>
           <Badge variant="secondary">Featured</Badge>
         </CardAction> */}
-                  <CardTitle className=" uppercase text-xl 2xl:text-2xl font-extralight ">
+                  <CardTitle className=" line-clamp-2 uppercase text-xl 2xl:text-2xl font-extralight ">
                     {data.title}
                   </CardTitle>
                 </CardHeader>
