@@ -1,5 +1,8 @@
 import { useState } from "react";
 import { motion, useAnimationFrame, useMotionValue, useTransform, wrap } from "motion/react";
+import { GatewayOverhead } from "../ui/gateway-svg-illustration";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { CodeXmlIcon, GithubIcon, VisualStudioCodeIcon } from "@hugeicons/core-free-icons";
 
 interface RowProps {
   items: string[];
@@ -62,7 +65,22 @@ function MarqueeRow({ items, direction = "left", speed = 8 }: RowProps) {
 export default function SkillSection() {
   const rows = [
     {
-      items: ["Interactive", "Frontend", "React", "UI/UX"],
+      items: [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next JS",
+        "Tanstack",
+        "Redux",
+        "Zustand",
+        "Node JS",
+        "Express",
+        "PostgreSQL",
+        "Bootstrap",
+        "Tailwind CSS",
+        "Shadcn UI",
+        "Figma",
+      ],
       direction: "left" as const,
       speed: 3,
     },
@@ -73,7 +91,7 @@ export default function SkillSection() {
       <div className="container py-10 border-x border-black/10">
         <h3
           data-cursor-hover
-          className=" w-fit uppercase text-xl sm:text-2xl md:text-3xl font-extrabold text-black/90"
+          className=" text-center lg:mx-auto lg:w-fit uppercase text-xl sm:text-2xl md:text-3xl font-extrabold text-black/90"
         >
           Here are some of the technologies I work with.
         </h3>
@@ -83,6 +101,32 @@ export default function SkillSection() {
         <MarqueeRow key={index} items={row.items} direction={row.direction} speed={row.speed} />
       ))}
       <div className=" left-0 w-full absolute border-b border-black/10"></div>
+      <GatewayOverhead
+        showBackgroundGrid
+        className=" mx-auto"
+        iconColor="#00000033"
+        leftLineColor="#00000033"
+        rightLineColor="#00000033"
+        centerLineColor="#00000033"
+        borderColor="#0000004D"
+        leftIcon={
+          <g transform="translate(41 25)">
+            <HugeiconsIcon icon={CodeXmlIcon} size={16} color="#171717" />
+          </g>
+        }
+        centerIcon={
+          <g transform="translate(125 25)">
+            <HugeiconsIcon icon={GithubIcon} size={14} color="#171717" />
+          </g>
+        }
+        rightIcon={
+          <g transform="translate(209 25)">
+            <HugeiconsIcon icon={VisualStudioCodeIcon} size={14} color="#171717" />
+          </g>
+        }
+        width={300}
+        height={150}
+      />
     </div>
   );
 }
