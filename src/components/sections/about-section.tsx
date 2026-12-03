@@ -14,7 +14,7 @@ export default function AboutSection() {
             className=" w-fit uppercase text-xl sm:text-2xl md:text-3xl font-extrabold"
             effect="rise"
             splitType="chars"
-            delay={50}
+            delay={30}
             duration={1.25}
             staggerFrom="start"
             trigger="view"
@@ -44,7 +44,7 @@ export default function AboutSection() {
               className="text-2xl lg:text-4xl font-extralight leading-tight"
               effect="rise"
               splitType="chars"
-              delay={50}
+              delay={0}
               duration={1.25}
               staggerFrom="start"
               trigger="view"

@@ -52,7 +52,7 @@ export default function ServiceSection() {
             className="w-fit uppercase text-xl sm:text-2xl md:text-3xl font-extrabold"
             effect="rise"
             splitType="chars"
-            delay={50}
+            delay={30}
             duration={1.25}
             staggerFrom="start"
             trigger="view"
