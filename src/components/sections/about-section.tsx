@@ -6,7 +6,7 @@ import ElectricBorder from "#/components/ElectricBorder";
 export default function AboutSection() {
   return (
     <section id="about" className="relative  text-gray-50 bg-black/90">
-      <div className="container py-10 lg:py-14 border border-white/10 space-y-3">
+      <div className="container py-10 lg:py-14 2xl:py-20 border border-white/10 space-y-3">
         <div className=" flex justify-between pb-5">
           <SplitText
             data-cursor-hover

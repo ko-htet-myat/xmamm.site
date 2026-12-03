@@ -113,7 +113,7 @@ export default function SkillSection() {
 
   return (
     <div className="w-full overflow-hidden text-black/70 dark:text-white">
-      <div className="container py-10 border-x border-black/10">
+      <div className="container py-10 lg:py-14 2xl:py-20 border-x border-black/10">
         <h3
           data-cursor-hover
           className=" text-center lg:mx-auto lg:w-fit uppercase text-xl sm:text-2xl md:text-3xl font-extrabold text-black/90"

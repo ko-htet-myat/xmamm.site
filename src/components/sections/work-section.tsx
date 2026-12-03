@@ -7,7 +7,7 @@ export default function WorkSection() {
   return (
     <section id="projects" className=" relative  text-black/90 bg-gray-50">
       <div className=" left-0 w-full absolute border-b border-black/10"></div>
-      <div className="container py-10 border-x border-black/10">
+      <div className="container py-10 lg:py-14 2xl:py-20 border-x border-black/10">
         <div className=" pb-10">
           <SplitText
             data-cursor-hover
